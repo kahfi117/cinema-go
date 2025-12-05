@@ -1,4 +1,4 @@
-module formative-13
+module cinema
 
 go 1.25.3
 

@@ -1,7 +1,7 @@
 package controllers
 
 import (
-	. "formative-13/configs"
+	. "cinema/configs"
 	"net/http"
 
 	"github.com/gin-gonic/gin"

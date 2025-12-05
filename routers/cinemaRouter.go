@@ -1,7 +1,7 @@
 package routers
 
 import (
-	"formative-13/controllers"
+	"cinema/controllers"
 
 	"github.com/gin-gonic/gin"
 )

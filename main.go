@@ -1,8 +1,8 @@
 package main
 
 import (
-	"formative-13/configs"
-	"formative-13/routers"
+	"cinema/configs"
+	"cinema/routers"
 )
 
 func main() {
